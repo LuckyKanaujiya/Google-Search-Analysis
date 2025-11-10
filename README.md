@@ -93,6 +93,3 @@ If not → index-based random split
 
 
 
-
-
-If you want, I can **generate this as a README.md file** for download.
