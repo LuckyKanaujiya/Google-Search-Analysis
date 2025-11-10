@@ -4,7 +4,7 @@
 A complete data analysis project performed in **Google Colab** using an **Excel (.xls/.xlsx) dataset**.
 This project includes data uploading, cleaning, preprocessing, encoding, visualization, and exporting the final cleaned dataset.
 
-## 🚀 Project Overview
+##  Project Overview
 
 This project demonstrates a full data-analysis workflow on a Google Search dataset using **Python in Google Colab**.
 It includes:
@@ -22,14 +22,14 @@ It includes:
 
 This project is designed for **beginners**, **students**, and **data-analysis learners**.
 
-## 📁 Files Included
+## Files Included
 
 | File         
 | `notebook.ipynb`           
 | `data-export.xls/xlsx`                                    |
 
 
-## 🛠️ Technologies Used
+## Technologies Used
 
 * **Python**
 * **Google Colab**
@@ -72,7 +72,7 @@ The notebook generates multiple plots:
 * Pie Chart
 
 
-## 🧹 Data Cleaning Steps
+##  Data Cleaning Steps
 
 ✔ Remove extra spaces
 ✔ Fix inconsistent data types
@@ -83,7 +83,7 @@ The notebook generates multiple plots:
 ✔ Scale numeric values using StandardScaler
 
 
-## 🤖 Machine Learning Preparation
+##  Machine Learning Preparation
 
 The dataset is automatically checked for:
 
